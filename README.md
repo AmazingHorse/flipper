@@ -14,6 +14,7 @@ Personal workspace for Flipper Zero as an **embedded development aid**, centered
 mise install
 mise run install
 mise run probe          # read-only → state/inventory.json
+mise run apps:fetch     # curated Lab FAPs for your API (.fap gitignored; re-fetch anytime)
 mise run deploy         # host templates + USB hash-skip Flipper sync (no Dev Board flash)
 ```
 
@@ -41,6 +42,8 @@ mise run irdb:fetch -- TVs/LG/LG_55LB870V_ZA.ir --curate
 
 | Doc | Covers |
 |-----|--------|
+| [docs/pinouts.md](docs/pinouts.md) | Flipper + Wi-Fi Dev Board pinouts and current/voltage limits |
+| [docs/apps/README.md](docs/apps/README.md) | Per-app guides: Wi-Fi board need + pinout |
 | [docs/deploy.md](docs/deploy.md) | Probe, deploy, sync, IRDB fetch, write minimization |
 | [docs/devboard.md](docs/devboard.md) | Wi-Fi Dev Board pins, flash vs daily sync |
 | [docs/ecosystem.md](docs/ecosystem.md) | Stock + Lab embdev apps |

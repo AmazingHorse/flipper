@@ -1,0 +1,11 @@
+{
+  "alias": "dap_link",
+  "api": "87.1",
+  "bytes": 43980,
+  "catalog_app_id": "64d2039113043e71ea766444",
+  "catalog_version_id": "66e16f228784177b9dca83eb",
+  "name": "DAP Link",
+  "sha256": "a826adea2270cc4831782567583373d3d4a955bf58e07f95a22225a2dd33199d",
+  "source": "https://catalog.flipperzero.one/api/v0/1/application/version/66e16f228784177b9dca83eb/build/f7/87.1",
+  "version": "1.3"
+}

@@ -29,9 +29,14 @@ description = "Sparse-fetch IRDB path(s) into .cache; add --curate to copy into 
 run = "python tools/irdb_fetch.py"
 depends = ["install"]
 
-[tasks."irdb:search"]
-description = "Search upstream Flipper-IRDB paths (GitHub tree API); optional --fetch/--fetch-all"
-run = "python tools/irdb_search.py"
+[tasks."apps:fetch"]
+description = "Download curated Lab FAPs for device API into payload/ext/apps"
+run = "python tools/apps_fetch.py"
+depends = ["install"]
+
+[tasks."apps:search"]
+description = "Search Flipper Lab catalog (alias/name/description)"
+run = "python tools/apps_fetch.py --search"
 depends = ["install"]
 
 [tasks."deploy:host"]
@@ -40,8 +45,13 @@ run = "python tools/deploy_host.py"
 depends = ["install"]
 
 [tasks."deploy:flipper"]
-description = "USB hash-skip sync curated payload to Flipper /ext"
+description = "USB hash-skip sync curated payload to Flipper /ext (official FlipperStorage)"
 run = "python tools/sync_flipper.py"
+depends = ["install"]
+
+[tasks."deploy:flipper-apps"]
+description = "USB sync only curated .fap apps (slow; prefer sync:sd for bulk)"
+run = "python tools/sync_flipper.py --apps-only"
 depends = ["install"]
 
 [tasks.deploy]

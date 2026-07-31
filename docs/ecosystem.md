@@ -43,6 +43,16 @@ Host-side companions: OpenOCD + GDB (with DAP Link), avrdude (with AVR ISP), Pul
 
 See [shields.md](shields.md) for Wi-Fi Dev Board, Video Game Module, proto boards, third-party RF boards, and motor power / isolation patterns.
 
-## Gap policy
+## Lab apps (curated payload)
 
-Only propose a custom FAP when none of the above cover the workflow after a concrete use case is defined. Document the gap here when found.
+Without the Wi-Fi Dev Board, this repo ships an embdev GPIO pack (DAP Link, SWD Probe, UART/SPI/I2C tools, etc.):
+
+```bash
+python tools/probe.py
+python tools/apps_fetch.py          # downloads FAPs matching inventory API (87.1 on OFW 1.4.3)
+python tools/apps_fetch.py --search uart
+python tools/sync_flipper.py        # hash-skip sync to /ext/apps/...
+```
+
+Manifest: [`payload/apps.toml`](../payload/apps.toml). **Per-app Wi-Fi board / pinout guides:** [docs/apps/README.md](apps/README.md). See also [docs/deploy.md](deploy.md).
+

@@ -16,10 +16,13 @@ host/generated/
 # Flipper / tooling artifacts
 dist/
 build/
-*.fap
 *.ufbt/
 .venv/
 venv/
+# FAP binaries are fetched via apps_fetch (not committed). Sidecar metadata is tracked.
+*.fap
+!payload/ext/**/*.fap.json
+
 
 # OS / editor
 .DS_Store

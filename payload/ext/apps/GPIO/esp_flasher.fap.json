@@ -1,0 +1,11 @@
+{
+  "alias": "esp_flasher",
+  "api": "87.1",
+  "bytes": 34048,
+  "catalog_app_id": "64ac51c444f416a1559b8203",
+  "catalog_version_id": "68b0387b88d2494551b645cb",
+  "name": "ESP Flasher",
+  "sha256": "68f27e66e7048577bcda6a8f558dda2e54cb0ceecc70bc5aac3e7e15d1d75d5f",
+  "source": "https://catalog.flipperzero.one/api/v0/1/application/version/68b0387b88d2494551b645cb/build/f7/87.1",
+  "version": "1.7"
+}

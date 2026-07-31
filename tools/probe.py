@@ -123,13 +123,24 @@ def parse_device_info(raw_text: str) -> dict[str, Any]:
         "firmware_branch": r"firmware_branch\s*:\s*(.+)",
         "firmware_origin": r"firmware_origin_fork?\s*:\s*(.+)",
         "firmware_origin_git": r"firmware_origin_git\s*:\s*(.+)",
+        "firmware_api_major": r"firmware_api_major\s*:\s*(.+)",
+        "firmware_api_minor": r"firmware_api_minor\s*:\s*(.+)",
         "radio_stack": r"radio_stack\s*:\s*(.+)",
         "name": r"name\s*:\s*(.+)",
     }
     for key, pattern in patterns.items():
         match = re.search(pattern, raw_text, re.IGNORECASE)
         if match:
-            fields[key] = match.group(1).strip()
+            value = match.group(1).strip()
+            if key in {"firmware_api_major", "firmware_api_minor"}:
+                try:
+                    fields[key] = int(value)
+                    continue
+                except ValueError:
+                    pass
+            fields[key] = value
+    if "firmware_api_major" in fields and "firmware_api_minor" in fields:
+        fields["firmware_api"] = f"{fields['firmware_api_major']}.{fields['firmware_api_minor']}"
     return fields
 
 

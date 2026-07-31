@@ -1,0 +1,11 @@
+{
+  "alias": "signal_generator",
+  "api": "87.1",
+  "bytes": 11768,
+  "catalog_app_id": "64d2039f13043e71ea76649f",
+  "catalog_version_id": "6805cb2ebecf8a884dd08880",
+  "name": "Signal Generator",
+  "sha256": "856a79e12345be8d36772dfa455967827aae1d542f0abef3107575a47299e7d0",
+  "source": "https://catalog.flipperzero.one/api/v0/1/application/version/6805cb2ebecf8a884dd08880/build/f7/87.1",
+  "version": "1.2"
+}

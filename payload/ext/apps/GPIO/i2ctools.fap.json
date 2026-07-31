@@ -1,0 +1,11 @@
+{
+  "alias": "i2ctools",
+  "api": "87.1",
+  "bytes": 12472,
+  "catalog_app_id": "64a1bd56dfad80d52712d873",
+  "catalog_version_id": "64a1bd56dfad80d52712d88a",
+  "name": "i2c Tools",
+  "sha256": "c56d837e760162c1fbb3a99742f36ce30fb495d8ce4ad61448200e91ee1e7e77",
+  "source": "https://catalog.flipperzero.one/api/v0/1/application/version/64a1bd56dfad80d52712d88a/build/f7/87.1",
+  "version": "1.1"
+}

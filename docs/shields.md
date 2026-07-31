@@ -8,7 +8,7 @@ Inventory of Flipper GPIO add-ons. **No ready-made Flipper shield safely powers 
 - Pin **1 (5V)** and pin **9 (3.3V)** are for light peripherals; 3.3V is shared with the SD card path—do not hang high-current loads there.
 - **Never** wire motors (or inductive loads) directly to Flipper GPIO or Flipper power pins.
 
-Official overview: [GPIO & modules](https://docs.flipper.net/gpio-and-modules).
+Official overview: [GPIO & modules](https://docs.flipper.net/gpio-and-modules). **Full pin tables + current/voltage limits:** [pinouts.md](pinouts.md).
 
 ## Official / first-party boards
 

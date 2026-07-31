@@ -4,6 +4,8 @@ Hardware baseline for this workspace: Flipper Zero + official **Wi-Fi Dev Board*
 
 ## What you get when attached
 
+Full Flipper + board pinout tables and limits: **[pinouts.md](pinouts.md)**.
+
 | Flipper pin | Role |
 |-------------|------|
 | 10 | SWCLK |
@@ -18,6 +20,8 @@ Docs: [Dev Board overview](https://developer.flipper.net/flipperzero/doxygen/dev
 ## Pin claims
 
 While `board_attached` is true, do **not** plan GPIO DAP Link / USB-UART-on-header workflows on pins 10/12/13/14 — the backpack owns them. Use the Dev Board as the probe instead.
+
+Per-app detail (which tools still work with the backpack on): [docs/apps/README.md](apps/README.md).
 
 Record attachment in `state/devboard.local.json` (see example in `state/`).
 

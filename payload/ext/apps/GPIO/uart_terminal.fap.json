@@ -1,0 +1,11 @@
+{
+  "alias": "uart_terminal",
+  "api": "87.1",
+  "bytes": 28812,
+  "catalog_app_id": "64a7e9a444f416a1559b806f",
+  "catalog_version_id": "68cdab65721e74ef7e661496",
+  "name": "UART Terminal",
+  "sha256": "1380ec0233d8c2aea1fa43b2d39b95e5f1b409b7aae6dfe043a916d8b3bf3611",
+  "source": "https://catalog.flipperzero.one/api/v0/1/application/version/68cdab65721e74ef7e661496/build/f7/87.1",
+  "version": "1.7"
+}

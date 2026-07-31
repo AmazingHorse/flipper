@@ -1,0 +1,11 @@
+{
+  "alias": "flipper_spi_terminal",
+  "api": "87.1",
+  "bytes": 53512,
+  "catalog_app_id": "67600855d9b4ee25ba4c50df",
+  "catalog_version_id": "67ff7bfc8bf88647927d5c75",
+  "name": "SPI-Terminal",
+  "sha256": "2be076b2ef88d2b4c7863ff536b0c1b0ba370691da3f44810ff28aba063f16d2",
+  "source": "https://catalog.flipperzero.one/api/v0/1/application/version/67ff7bfc8bf88647927d5c75/build/f7/87.1",
+  "version": "0.4"
+}

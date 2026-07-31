@@ -1,0 +1,11 @@
+{
+  "alias": "spi_mem_manager",
+  "api": "87.1",
+  "bytes": 68244,
+  "catalog_app_id": "64d2039413043e71ea76646f",
+  "catalog_version_id": "66e16f2c7c1a055661d329d8",
+  "name": "SPI Mem Manager",
+  "sha256": "3d362e4ba021910673a27845e65d3bf290fe6e1d12b3b001c12e842d3a7e100b",
+  "source": "https://catalog.flipperzero.one/api/v0/1/application/version/66e16f2c7c1a055661d329d8/build/f7/87.1",
+  "version": "1.4"
+}

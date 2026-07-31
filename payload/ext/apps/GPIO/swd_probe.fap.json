@@ -1,0 +1,11 @@
+{
+  "alias": "swd_probe",
+  "api": "87.1",
+  "bytes": 134728,
+  "catalog_app_id": "64a7e99e7f4407fb89916426",
+  "catalog_version_id": "68cdab6d3a42809bf4b716b6",
+  "name": "SWD Probe",
+  "sha256": "99ba0760223352a9b001e01aa544ba41a45bccbe5de7d27a5f716a2b9399580b",
+  "source": "https://catalog.flipperzero.one/api/v0/1/application/version/68cdab6d3a42809bf4b716b6/build/f7/87.1",
+  "version": "1.4"
+}

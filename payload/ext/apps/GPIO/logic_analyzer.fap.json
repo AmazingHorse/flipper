@@ -1,0 +1,11 @@
+{
+  "alias": "logic_analyzer",
+  "api": "87.1",
+  "bytes": 10052,
+  "catalog_app_id": "68ed3134721e74ef7e6a3ac2",
+  "catalog_version_id": "68ed3134721e74ef7e6a3ac9",
+  "name": "Logic Analyzer",
+  "sha256": "822c8be6882df1248fa86a92b5ac886ee082c5975b99e681455d733e858e0859",
+  "source": "https://catalog.flipperzero.one/api/v0/1/application/version/68ed3134721e74ef7e6a3ac9/build/f7/87.1",
+  "version": "1.0"
+}

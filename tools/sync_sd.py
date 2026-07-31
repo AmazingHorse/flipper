@@ -15,20 +15,28 @@ from common import ASSETS_INFRARED, PAYLOAD_EXT, repo_relative
 SKIP_NAMES = {".gitkeep", ".gitignore", "README.md"}
 
 
+def should_skip_file(path: Path) -> bool:
+    if path.name in SKIP_NAMES:
+        return True
+    if path.name.endswith(".fap.json"):
+        return True
+    return False
+
+
 def iter_source_files() -> list[tuple[Path, Path]]:
     """Return (local_file, relative_path_under_ext)."""
     mapping: list[tuple[Path, Path]] = []
 
     if ASSETS_INFRARED.is_dir():
         for path in sorted(ASSETS_INFRARED.rglob("*")):
-            if not path.is_file() or path.name in SKIP_NAMES:
+            if not path.is_file() or should_skip_file(path):
                 continue
             relative = Path("infrared") / path.relative_to(ASSETS_INFRARED)
             mapping.append((path, relative))
 
     if PAYLOAD_EXT.is_dir():
         for path in sorted(PAYLOAD_EXT.rglob("*")):
-            if not path.is_file() or path.name in SKIP_NAMES:
+            if not path.is_file() or should_skip_file(path):
                 continue
             relative = path.relative_to(PAYLOAD_EXT)
             if relative.as_posix().startswith("infrared/"):

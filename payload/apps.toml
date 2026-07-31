@@ -1,0 +1,83 @@
+# Curated Flipper Lab apps for this workspace (official firmware / matching API).
+# Fetch with: python tools/apps_fetch.py
+# Search catalog: python tools/apps_fetch.py --search "uart"
+# Guides: docs/apps/README.md (Wi-Fi board need + pinout impact per app)
+
+target_api_fallback = "87.1"
+
+[[apps]]
+alias = "dap_link"
+category = "GPIO"
+guide = "docs/apps/dap_link.md"
+wifi_board = "alternative"
+why = "CMSIS-DAP probe for external targets; Dev Board is better for debugging Flipper itself."
+
+[[apps]]
+alias = "swd_probe"
+category = "GPIO"
+guide = "docs/apps/swd_probe.md"
+wifi_board = "none"
+why = "Standalone SWD pin find / dump / scripts without a host debugger."
+
+[[apps]]
+alias = "uart_terminal"
+category = "GPIO"
+guide = "docs/apps/uart_terminal.md"
+wifi_board = "conflicts_13_14"
+why = "On-device UART console (complements stock USB-UART Bridge)."
+
+[[apps]]
+alias = "spi_mem_manager"
+category = "GPIO"
+guide = "docs/apps/spi_mem_manager.md"
+wifi_board = "usually_ok"
+why = "Read/write 25-series SPI flash."
+
+[[apps]]
+alias = "flipper_spi_terminal"
+category = "GPIO"
+guide = "docs/apps/flipper_spi_terminal.md"
+wifi_board = "usually_ok"
+why = "Interactive SPI terminal."
+
+[[apps]]
+alias = "i2ctools"
+category = "GPIO"
+guide = "docs/apps/i2ctools.md"
+wifi_board = "check_pins"
+why = "I2C scan / read / write."
+
+[[apps]]
+alias = "avr_isp"
+category = "GPIO"
+guide = "docs/apps/avr_isp.md"
+wifi_board = "usually_ok"
+why = "AVR dump/flash + avrdude ISP bridge."
+
+[[apps]]
+alias = "esp_flasher"
+category = "GPIO"
+guide = "docs/apps/esp_flasher.md"
+wifi_board = "conflicts_13_14"
+why = "Flash ESP chips from the Flipper (no PC required on-target)."
+
+[[apps]]
+alias = "logic_analyzer"
+category = "GPIO"
+guide = "docs/apps/logic_analyzer.md"
+wifi_board = "avoid_claimed_pins"
+why = "OLS-compatible capture for PulseView."
+
+[[apps]]
+alias = "signal_generator"
+category = "GPIO"
+guide = "docs/apps/signal_generator.md"
+wifi_board = "avoid_claimed_pins"
+why = "GPIO digital signal patterns."
+
+[[apps]]
+alias = "gpio_reader"
+category = "GPIO"
+guide = "docs/apps/gpio_reader.md"
+wifi_board = "useful_with_board"
+why = "Live GPIO pin state display."

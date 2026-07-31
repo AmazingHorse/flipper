@@ -1,0 +1,11 @@
+{
+  "alias": "avr_isp",
+  "api": "87.1",
+  "bytes": 91300,
+  "catalog_app_id": "64d2039b9dcecacb9028b1f5",
+  "catalog_version_id": "680f17c5becf8a884dd2abce",
+  "name": "AVR Flasher",
+  "sha256": "ca982273d057bdd8b5d9ea12e6d3e3a5324a654e0be5dd55cce80acde1349ad5",
+  "source": "https://catalog.flipperzero.one/api/v0/1/application/version/680f17c5becf8a884dd2abce/build/f7/87.1",
+  "version": "1.5"
+}

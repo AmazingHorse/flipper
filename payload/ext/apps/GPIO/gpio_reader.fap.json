@@ -1,0 +1,11 @@
+{
+  "alias": "gpio_reader",
+  "api": "87.1",
+  "bytes": 4724,
+  "catalog_app_id": "64a7e9467f4407fb899163f8",
+  "catalog_version_id": "68cdab6a721e74ef7e6614d3",
+  "name": "[GPIO] Reader",
+  "sha256": "b47b1cfc6f1df89d46384f6a78d40b3375fc6240b1af33c9a6c4f011808e216c",
+  "source": "https://catalog.flipperzero.one/api/v0/1/application/version/68cdab6a721e74ef7e6614d3/build/f7/87.1",
+  "version": "1.3"
+}
