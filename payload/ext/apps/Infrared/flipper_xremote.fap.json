@@ -1,0 +1,11 @@
+{
+  "alias": "flipper_xremote",
+  "api": "87.1",
+  "bytes": 66124,
+  "catalog_app_id": "6523ee9d624fe737a0dd9ee0",
+  "catalog_version_id": "69b8a91d88d2494551c9057e",
+  "name": "XRemote",
+  "sha256": "3e36589b81b18e094ef9f316a814bc85f90f58926a182f9b0e7d9ca573b6f644",
+  "source": "https://catalog.flipperzero.one/api/v0/1/application/version/69b8a91d88d2494551c9057e/build/f7/87.1",
+  "version": "1.4"
+}

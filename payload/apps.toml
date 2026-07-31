@@ -81,3 +81,17 @@ category = "GPIO"
 guide = "docs/apps/gpio_reader.md"
 wifi_board = "useful_with_board"
 why = "Live GPIO pin state display."
+
+[[apps]]
+alias = "24cxxprog"
+category = "GPIO"
+guide = "docs/apps/24cxxprog.md"
+wifi_board = "check_pins"
+why = "I2C 24Cxx EEPROM programmer (complements SPI Mem Manager)."
+
+[[apps]]
+alias = "flipper_xremote"
+category = "Infrared"
+guide = "docs/apps/flipper_xremote.md"
+wifi_board = "none"
+why = "Advanced IR remote UI over stock Saved Remotes."

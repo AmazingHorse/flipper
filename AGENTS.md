@@ -10,7 +10,8 @@ Flipper Zero workspace for embdev aid, curated SD payloads, and official **Wi-Fi
 - Run `mise run probe` before deploy-related work; use `state/inventory.json` instead of re-guessing ports.
 - Curate IR via `mise run irdb:search` / `mise run irdb:fetch -- <path> --curate` (upstream → `.cache/` → `assets/infrared/`). Never treat `Flipper-IRDB-main/` as the source of truth.
 - Hash-skip sync only; no default deletes; do not flash Dev Board unless the user asks (`flash:devboard`).
-- Respect pinned versions in `mise.toml` / `requirements.txt` / README.
+- Respect pinned versions in `mise.toml` / `requirements.txt` / README. Host CLIs: `mise run host:bootstrap` (openocd, avrdude, arm gdb) — see [docs/host.md](docs/host.md).
+- Prefer WSL/Linux when building **target** firmware (MCUs you flash/debug via Flipper or the Wi-Fi Dev Board). Flipper OFW/FAP builds are rare — only when implementing something on-device; prefer Lab/stock apps. Same `mise.toml` pins apply inside WSL after `mise install`.
 - When `board_attached`, treat pins 10/12/13/14 as claimed by the backpack (see [docs/pinouts.md](docs/pinouts.md)).
 
 ## Do not

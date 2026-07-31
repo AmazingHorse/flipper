@@ -1,0 +1,11 @@
+# Example avrdude invocation shape when using Flipper AVR ISP as the programmer.
+# probed_at: ${probed_at}
+# flipper_port: ${flipper_port}
+# board_attached: ${board_attached}
+#
+# Confirm -c / -P from the AVR ISP FAP Help for your firmware build.
+# Docs: docs/host.md
+#
+#   avrdude -c <programmer> -p m328p -P ${flipper_port} -U flash:w:firmware.hex:i
+#
+# Leave board_attached=false (or free ISP pins) if the Wi-Fi backpack contends for GPIO.

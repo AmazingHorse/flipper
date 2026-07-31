@@ -6,6 +6,7 @@ alwaysApply: true
 # Flipper monorepo scope
 
 - Hardware baseline: Flipper + official Wi-Fi Dev Board (Black Magic). Pins 10/12/13/14 claimed when attached — see `docs/pinouts.md`.
+- Host builds **target** firmware; Flipper/Dev Board are the probe/programmer path. Flipper OFW/FAP compile only when implementing on-device.
 - Run `mise run probe` before deploy; use `state/inventory.json`; never commit it.
 - Find IR with `irdb:search`, curate with `irdb:fetch` (upstream → `.cache/` → `assets/infrared/`) — do not copy from `Flipper-IRDB-main/`.
 - USB sync is hash-skip / no default deletes; Dev Board flash only via `flash:devboard`.

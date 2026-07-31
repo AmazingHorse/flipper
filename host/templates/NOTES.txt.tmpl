@@ -8,3 +8,18 @@ board_attached=${board_attached}
 devboard_cdc=${devboard_cdc}
 devboard_bootloader=${devboard_bootloader}
 blackmagic_gdb_default=${blackmagic_gdb_default}
+
+# Companions (install on the PC — not synced to Flipper)
+# Bootstrap: mise run host:bootstrap
+# Full notes: docs/host.md
+#
+# OpenOCD (CMSIS-DAP Dev Board USB mode):
+#   openocd -f host/generated/openocd/cmsis-dap-flipper.cfg
+#
+# GDB / VS Code attach configs:
+#   host/generated/vscode/launch.json
+#   Black Magic Wi-Fi default: ${blackmagic_gdb_default}
+#   arm-none-eabi-gdb comes from mise gcc-arm-none-eabi
+#
+# PulseView: manual GUI install — see docs/host.md
+# avrdude: mise-pinned; pair with AVR ISP FAP

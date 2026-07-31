@@ -57,3 +57,12 @@ mise run deploy:flipper      # USB sync FAPs + IR (hash-skip)
 
 Apps are matched to the Flipper API from `mise run probe` (your device: **87.1** on OFW 1.4.3).
 
+## Host companions
+
+PC tools are bootstrapped with mise — see [host.md](host.md):
+
+```bash
+mise run host:bootstrap   # openocd, avrdude, arm-none-eabi-gdb + pip
+mise run deploy:host      # → host/generated/
+```
+

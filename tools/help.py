@@ -22,12 +22,16 @@ Common examples
   mise run deploy:flipper-apps    # FAPs only over USB
   mise run sync:sd -- E:\\\\         # bulk copy to mounted SD root
   mise run flash:devboard         # Black Magic; hold BOOT first
+  mise run host:bootstrap         # openocd + avrdude + arm gdb
+  mise run host:check             # verify companion CLIs
+  mise run deploy:host            # OpenOCD / GDB / companion snippets
 
 Notes
 -----
   - Pass script args after --  (e.g. mise run sync:sd -- E:\\\\)
   - sync_* / deploy never flash the Wi-Fi Dev Board
   - .fap binaries are gitignored; re-fetch with apps:fetch
+  - Host companions: docs/host.md (this repo is not for dotfiles)
 """
 
 

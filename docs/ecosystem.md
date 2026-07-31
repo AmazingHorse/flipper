@@ -31,9 +31,10 @@ Official GPIO overview: [docs.flipper.net — GPIO & modules](https://docs.flipp
 | ESP chip flash from device | ESP Flasher | [lab](https://lab.flipper.net/apps/esp_flasher) |
 | Logic capture → PulseView | Logic Analyzer | [lab](https://lab.flipper.net/apps/logic_analyzer) |
 | GPIO explorer / reader / signal gen | various GPIO apps | see [awesome list GPIO](https://github.com/123fzero/flipper-zero-awesome#gpio) |
+| I2C 24Cxx EEPROM | 24cxxprog | [lab](https://lab.flipper.net/apps/24cxxprog) |
+| Advanced IR remotes | XRemote | [lab](https://lab.flipper.net/apps/flipper_xremote) |
 
-Host-side companions: OpenOCD + GDB (with DAP Link), avrdude (with AVR ISP), PulseView (with Logic Analyzer).
-
+Host-side companions (OpenOCD + GDB, avrdude, PulseView): **[host.md](host.md)**.
 ## Pinout and module references
 
 - [UberGuidoZ Flipper GPIO](https://github.com/UberGuidoZ/Flipper/tree/main/GPIO) — community pinouts and module notes

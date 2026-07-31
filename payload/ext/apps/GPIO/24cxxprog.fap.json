@@ -1,0 +1,11 @@
+{
+  "alias": "24cxxprog",
+  "api": "87.1",
+  "bytes": 22312,
+  "catalog_app_id": "69ac88d788d2494551c83966",
+  "catalog_version_id": "69b8a9e7b51b89169a4210fc",
+  "name": "24cxxprog",
+  "sha256": "077cf85a26edf64e4963d7841520abd3a93d111be5a7ad4569c6adecd1c71df1",
+  "source": "https://catalog.flipperzero.one/api/v0/1/application/version/69b8a9e7b51b89169a4210fc/build/f7/87.1",
+  "version": "2.0"
+}

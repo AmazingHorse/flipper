@@ -1,12 +1,23 @@
 # Toolchain — mise is source of truth (even if agent shells omit mise hooks).
 # https://mise.jdx.dev/
 #
-# Pins (also listed in README):
+# Pins (also listed in README / docs/host.md):
 #   python 3.12.13
 #   pyserial 3.5, ufbt 0.2.6  (requirements.txt)
+#   openocd 0.12.0-6 (xPack), avrdude 8.1, gcc-arm-none-eabi 13.3.Rel1
+
+[tool_alias]
+openocd = "github:xpack-dev-tools/openocd-xpack"
+avrdude = "github:avrdudes/avrdude"
 
 [tools]
 python = "3.12.13"
+openocd = "0.12.0-6"
+avrdude = "8.1"
+# Includes arm-none-eabi-gdb + gcc for *target* firmware (devices you
+# monitor/flash via Flipper or the Wi-Fi Dev Board). Not for daily Flipper OFW
+# builds. Same pin works on Windows / macOS / Linux+WSL — mise picks the asset.
+gcc-arm-none-eabi = "13.3.Rel1~amd64"
 
 [env]
 _.python.venv = { path = ".venv", create = true }
@@ -20,6 +31,19 @@ description = "Create venv and install pinned Python deps (skips if requirements
 sources = ["requirements.txt"]
 outputs = { auto = true }
 run = "python -m pip install -r requirements.txt"
+
+[tasks."host:bootstrap"]
+description = "Install mise host CLIs + Python deps; verify openocd/avrdude/gdb"
+run = """
+mise install
+python -m pip install -r requirements.txt
+python tools/host_check.py --strict
+"""
+
+[tasks."host:check"]
+description = "Verify host companion CLIs on PATH (mise-activated)"
+run = "python tools/host_check.py"
+depends = ["install"]
 
 [tasks.probe]
 description = "Read-only device probe → state/inventory.json"

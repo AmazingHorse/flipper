@@ -17,6 +17,8 @@ Guides for FAPs listed in [`payload/apps.toml`](../payload/apps.toml). **None of
 | Logic Analyzer | No | Pick channels away from **10/12/13/14** if board on | [logic_analyzer](logic_analyzer.md) |
 | Signal Generator | No | Same — avoid claimed pins | [signal_generator](signal_generator.md) |
 | GPIO Reader | No | Shows all pins; **10/12/13/14** reflect backpack if attached | [gpio_reader](gpio_reader.md) |
+| 24cxxprog | No | Check in-app I2C pins; avoid **10/12/13/14** if board on | [24cxxprog](24cxxprog.md) |
+| XRemote | No | IR only — backpack irrelevant | [flipper_xremote](flipper_xremote.md) |
 
 ## Pins the Wi-Fi Dev Board claims
 

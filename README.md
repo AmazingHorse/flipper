@@ -13,6 +13,7 @@ Personal workspace for Flipper Zero as an **embedded development aid**, centered
 ```bash
 mise install
 mise run install
+mise run host:bootstrap # openocd + avrdude + arm gdb (+ python deps check)
 mise run help           # task list + examples
 mise run probe          # read-only → state/inventory.json
 mise run apps:fetch     # curated Lab FAPs for your API (.fap gitignored; re-fetch anytime)
@@ -36,8 +37,11 @@ mise run irdb:fetch -- TVs/LG/LG_55LB870V_ZA.ir --curate
 | Python | **3.12.13** (`mise.toml`) | Stable Windows mise build used here; venv via mise |
 | pyserial | **3.5** (`requirements.txt`) | Serial probe + Flipper CLI sync |
 | ufbt | **0.2.6** (`requirements.txt`) | Official `devboard_flash` for Black Magic |
+| openocd | **0.12.0-6** xPack (`mise.toml`) | CMSIS-DAP / Dev Board USB debug |
+| avrdude | **8.1** (`mise.toml`) | AVR ISP FAP companion |
+| gcc-arm-none-eabi | **13.3.Rel1** (`mise.toml`) | GDB + gcc for **target** firmware (not Flipper OFW) |
 
-`mise` is source of truth even if an agent shell lacks mise hooks. Run `mise install` then `mise run install` before deploy. Bump pins deliberately and update this table.
+`mise` is source of truth even if an agent shell lacks mise hooks. Run `mise install` then `mise run host:bootstrap` once per machine/WSL. PulseView is a manual GUI install — see [docs/host.md](docs/host.md). Bump pins deliberately and update this table.
 
 ## Docs
 
@@ -46,6 +50,7 @@ mise run irdb:fetch -- TVs/LG/LG_55LB870V_ZA.ir --curate
 | [docs/pinouts.md](docs/pinouts.md) | Flipper + Wi-Fi Dev Board pinouts and current/voltage limits |
 | [docs/apps/README.md](docs/apps/README.md) | Per-app guides: Wi-Fi board need + pinout |
 | [docs/deploy.md](docs/deploy.md) | Probe, deploy, sync, IRDB fetch, write minimization |
+| [docs/host.md](docs/host.md) | Host bootstrap (mise), OpenOCD/GDB, PulseView, avrdude, WSL |
 | [docs/devboard.md](docs/devboard.md) | Wi-Fi Dev Board pins, flash vs daily sync |
 | [docs/ecosystem.md](docs/ecosystem.md) | Stock + Lab embdev apps |
 | [docs/irdb.md](docs/irdb.md) | Selective IRDB policy |

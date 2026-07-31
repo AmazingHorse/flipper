@@ -30,6 +30,7 @@ Record attachment in `state/devboard.local.json` (see example in `state/`).
 - Daily: `mise run deploy` — Flipper filesystem + host snippets only.
 - Flash Black Magic: `mise run flash:devboard` (BOOT mode + pinned `ufbt`). Not part of daily deploy (avoids wasteful ESP writes).
 
+Host GDB/OpenOCD/PulseView/avrdude usage: [host.md](host.md).
 ## Marauder / other images
 
 Documented as a future profile only. Default remains Black Magic.
