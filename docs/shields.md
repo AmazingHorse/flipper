@@ -14,7 +14,7 @@ Official overview: [GPIO & modules](https://docs.flipper.net/gpio-and-modules).
 
 | Board | Role | Motor-relevant? |
 |-------|------|-----------------|
-| [Wi-Fi Developer Board](https://developer.flipper.net/flipperzero/doxygen/dev_board.html) (ESP32-S2) | Black Magic / CMSIS-DAP debug, Wi-Fi logs, flash Flipper / targets | **No** — embdev debug aid |
+| [Wi-Fi Developer Board](https://developer.flipper.net/flipperzero/doxygen/dev_board.html) (ESP32-S2) | **Hardware baseline** — Black Magic / CMSIS-DAP; see [devboard.md](devboard.md) | **No** — embdev debug aid |
 | [Video Game Module](https://docs.flipper.net/video-game-module) (RP2040) | Screen mirroring, IMU, RP2040 GPIO breakout; can run standalone Pico-like firmware | **Not a motor driver** — logic GPIO only; possible co-MCU for PWM later |
 | [Proto Boards](https://flipper.net/products/proto-boards) | Blank PCBs that plug into Flipper GPIO | **Best official carrier** for mounting opto/MOSFET/terminals |
 

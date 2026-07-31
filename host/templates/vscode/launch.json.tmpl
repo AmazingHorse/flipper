@@ -1,0 +1,27 @@
+# Generated from inventory — do not edit by hand; run `mise run deploy:host`.
+# probed_at: ${probed_at}
+# flipper_port: ${flipper_port}
+# flipper_firmware: ${flipper_firmware}
+# board_attached: ${board_attached}
+# devboard_mode: ${devboard_mode}
+
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Attach Flipper FW (blackmagic Wi-Fi)",
+      "type": "gdb",
+      "request": "attach",
+      "gdbTarget": "${blackmagic_gdb_default}",
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": null
+    },
+    {
+      "name": "Attach Flipper FW (blackmagic USB — set gdbTarget to BM port)",
+      "type": "gdb",
+      "request": "attach",
+      "gdbTarget": "${flipper_port}",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

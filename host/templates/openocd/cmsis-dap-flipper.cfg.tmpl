@@ -1,0 +1,14 @@
+# OpenOCD example when Wi-Fi Dev Board is in CMSIS-DAP (DAPLink) USB mode.
+# probed_at: ${probed_at}
+# board_attached: ${board_attached}
+# cdc_ports: ${devboard_cdc}
+#
+# Usage (after switching Dev Board USB mode to DAP in its web UI):
+#   openocd -f host/generated/openocd/cmsis-dap-flipper.cfg
+
+source [find interface/cmsis-dap.cfg]
+transport select swd
+adapter speed 1000
+
+# STM32WB55 on Flipper Zero — adjust if your OpenOCD pack uses a different script name.
+source [find target/stm32wbx.cfg]

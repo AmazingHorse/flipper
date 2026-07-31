@@ -1,0 +1,6 @@
+{
+  "board_attached": true,
+  "mode": "blackmagic",
+  "ssid": "blackmagic",
+  "notes": "Set board_attached true when the Wi-Fi Dev Board is plugged onto the Flipper GPIO header."
+}

@@ -1,0 +1,16 @@
+# Curated Flipper payload -> /ext mapping
+version = 1
+
+[sync]
+# assets/infrared is always mapped to /ext/infrared by tools/sync_*.py
+include_assets_infrared = true
+# payload/ext contents (except infrared/) map to /ext/...
+include_payload_ext = true
+skip_names = [".gitkeep", ".gitignore", "README.md"]
+minimize_writes = true
+default_deletes = false
+
+[[notes]]
+path = "assets/infrared/TVs/LG/LG_55LB870V_ZA.ir"
+status = "partial"
+detail = "Works partially on owner TV; first sync smoke-test remote fetched from upstream IRDB."

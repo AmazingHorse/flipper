@@ -1,12 +1,68 @@
-# Toolchain for this Flipper workspace.
-# mise is the source of truth even if an agent shell does not load mise hooks.
+# Toolchain — mise is source of truth (even if agent shells omit mise hooks).
 # https://mise.jdx.dev/
+#
+# Pins (also listed in README):
+#   python 3.12.13
+#   pyserial 3.5, ufbt 0.2.6  (requirements.txt)
 
 [tools]
-# Pin host tools here as they become required (e.g. python, ufbt-related runtimes).
-# Left sparse on purpose for the docs-only bootstrap.
+python = "3.12.13"
 
-[tasks]
-# Future: irdb:fetch — sparse-clone a path from Flipper-IRDB into .cache/
-# Example intent (not wired yet):
-#   mise run irdb:fetch -- TVs/Samsung
+[env]
+_.python.venv = { path = ".venv", create = true }
+
+[tasks.install]
+description = "Create venv and install pinned Python deps"
+run = "python -m pip install -r requirements.txt"
+
+[tasks.probe]
+description = "Read-only device probe → state/inventory.json"
+run = "python tools/probe.py"
+depends = ["install"]
+
+[tasks.status]
+description = "Print last inventory (no device I/O)"
+run = "python tools/probe.py --status-only"
+
+[tasks."irdb:fetch"]
+description = "Sparse-fetch IRDB path(s) into .cache; add --curate to copy into assets/infrared"
+run = "python tools/irdb_fetch.py"
+depends = ["install"]
+
+[tasks."irdb:search"]
+description = "Search upstream Flipper-IRDB paths (GitHub tree API); optional --fetch/--fetch-all"
+run = "python tools/irdb_search.py"
+depends = ["install"]
+
+[tasks."deploy:host"]
+description = "Render host debug snippets from inventory (skip unchanged)"
+run = "python tools/deploy_host.py"
+depends = ["install"]
+
+[tasks."deploy:flipper"]
+description = "USB hash-skip sync curated payload to Flipper /ext"
+run = "python tools/sync_flipper.py"
+depends = ["install"]
+
+[tasks.deploy]
+description = "One-shot: probe → host templates → Flipper USB sync (does not flash Dev Board)"
+run = """
+python tools/probe.py
+python tools/deploy_host.py --require-inventory
+python tools/sync_flipper.py
+"""
+depends = ["install"]
+
+[tasks."sync:sd"]
+description = "Bulk copy curated payload onto mounted SD root (minimize overwrites)"
+run = "python tools/sync_sd.py"
+depends = ["install"]
+
+[tasks."flash:devboard"]
+description = "Flash official Black Magic firmware to Wi-Fi Dev Board (BOOT mode required)"
+run = """
+echo "Hold BOOT on the Dev Board, plug USB, release BOOT, then flashing..."
+python -m ufbt devboard_flash
+python tools/probe.py
+"""
+depends = ["install"]

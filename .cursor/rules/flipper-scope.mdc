@@ -1,13 +1,13 @@
 ---
-description: Flipper monorepo scope — prefer existing tools, no bulk IRDB, no motor drive from GPIO
+description: Flipper monorepo — Dev Board baseline, probe before deploy, remote IRDB fetch, minimize writes
 alwaysApply: true
 ---
 
 # Flipper monorepo scope
 
-- Prefer stock firmware and Flipper Lab apps over new custom FAPs.
-- Never commit full Flipper-IRDB or `Flipper-IRDB-main/`; use `assets/infrared/` for curated picks and `.cache/` for sparse fetches.
-- Do not delete `Flipper-IRDB-main/` unless the user asks.
-- `mise.toml` is toolchain source of truth.
-- Motors/loads need dedicated PSU + opto/relay/MOSFET isolation; Flipper GPIO is logic-only.
-- Read `docs/ecosystem.md`, `docs/irdb.md`, `docs/shields.md` before proposing new hardware or apps.
+- Hardware baseline: Flipper + official Wi-Fi Dev Board (Black Magic). Pins 10/12/13/14 claimed when attached.
+- Run `mise run probe` before deploy; use `state/inventory.json`; never commit it.
+- Find IR with `irdb:search`, curate with `irdb:fetch` (upstream → `.cache/` → `assets/infrared/`) — do not copy from `Flipper-IRDB-main/`.
+- USB sync is hash-skip / no default deletes; Dev Board flash only via `flash:devboard`.
+- Honor version pins in `mise.toml` and `requirements.txt` (see README).
+- Prefer stock/Lab apps over new FAPs; motors need dedicated PSU + isolation.

@@ -1,0 +1,36 @@
+{
+  "probed_at": "1970-01-01T00:00:00+00:00",
+  "host": {
+    "os": "example",
+    "system": "Windows",
+    "python": "3.12.13",
+    "paths": {
+      "python": "C:/path/to/python.exe",
+      "ufbt": "C:/path/to/ufbt",
+      "git": "C:/path/to/git.exe",
+      "mise": "C:/path/to/mise.exe"
+    },
+    "serial_ports": []
+  },
+  "flipper": {
+    "present": false,
+    "port": null,
+    "reachable": false,
+    "candidate_ports": [],
+    "device_info": {},
+    "sd_present": null,
+    "error": null
+  },
+  "devboard": {
+    "present": false,
+    "cdc_ports": [],
+    "bootloader_ports": [],
+    "in_bootloader": false,
+    "board_attached": false,
+    "mode": "blackmagic",
+    "firmware_profile": "blackmagic",
+    "notes": "",
+    "ssid": null,
+    "occupied_pins": []
+  }
+}

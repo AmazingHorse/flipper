@@ -13,19 +13,35 @@ Layout: `DeviceType / Brand / … / Model.ir`.
 3. Copy onto the Flipper SD card under `infrared/` (direct SD mount is faster/safer than QFlipper for many files).
 4. Optionally keep remotes you actually use in-repo under `assets/infrared/` (curated, small, committed).
 
-## On-demand sparse clone
+## Search upstream (on demand)
+
+Find paths without browsing GitHub by hand:
+
+```bash
+mise run irdb:search -- "LG 55LB870"
+mise run irdb:search -- LG_55LB870V_ZA --fetch          # curate first hit
+mise run irdb:search -- "TVs/LG" --limit 20
+```
+
+Uses the GitHub Trees API against [logickworkshop/Flipper-IRDB](https://github.com/logickworkshop/Flipper-IRDB) (no full clone). `--local-only` searches `.cache/Flipper-IRDB` if you already sparse-fetched.
+
+## On-demand sparse fetch (preferred)
+
+```bash
+mise run irdb:fetch -- TVs/LG/LG_55LB870V_ZA.ir --curate
+```
+
+This sparse-clones into `.cache/Flipper-IRDB` and copies into `assets/infrared/`. Do **not** curate by copying from a local `Flipper-IRDB-main/` zip dump.
+
+Manual equivalent:
 
 ```bash
 git clone --depth 1 --filter=blob:none --sparse https://github.com/logickworkshop/Flipper-IRDB.git .cache/Flipper-IRDB
 cd .cache/Flipper-IRDB
-git sparse-checkout set TVs/Samsung
+git sparse-checkout set TVs/LG
 ```
 
-Then copy chosen `.ir` files to `assets/infrared/` and/or the SD `infrared/` folder.
-
-One-offs: download a single file from the GitHub UI, or fetch a raw URL.
-
-`.cache/` is gitignored. A future `mise` task `irdb:fetch` may wrap this; not required yet.
+`.cache/` is gitignored.
 
 ## Local zip extract
 
