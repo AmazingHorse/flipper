@@ -1,0 +1,12 @@
+# Toolchain for this Flipper workspace.
+# mise is the source of truth even if an agent shell does not load mise hooks.
+# https://mise.jdx.dev/
+
+[tools]
+# Pin host tools here as they become required (e.g. python, ufbt-related runtimes).
+# Left sparse on purpose for the docs-only bootstrap.
+
+[tasks]
+# Future: irdb:fetch — sparse-clone a path from Flipper-IRDB into .cache/
+# Example intent (not wired yet):
+#   mise run irdb:fetch -- TVs/Samsung

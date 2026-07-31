@@ -1,0 +1,30 @@
+# Local IRDB zip extract (user-managed; do not commit)
+Flipper-IRDB-main/
+
+# On-demand sparse clones and other local caches
+.cache/
+
+# Flipper / tooling artifacts
+dist/
+build/
+*.fap
+*.ufbt/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*~
+.idea/
+.vscode/
+!.vscode/extensions.json
+
+# Python / Node leftovers if tooling appears later
+__pycache__/
+*.pyc
+.node_modules/
+node_modules/
+.env
+.env.*
+!

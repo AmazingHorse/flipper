@@ -1,0 +1,13 @@
+---
+description: Flipper monorepo scope — prefer existing tools, no bulk IRDB, no motor drive from GPIO
+alwaysApply: true
+---
+
+# Flipper monorepo scope
+
+- Prefer stock firmware and Flipper Lab apps over new custom FAPs.
+- Never commit full Flipper-IRDB or `Flipper-IRDB-main/`; use `assets/infrared/` for curated picks and `.cache/` for sparse fetches.
+- Do not delete `Flipper-IRDB-main/` unless the user asks.
+- `mise.toml` is toolchain source of truth.
+- Motors/loads need dedicated PSU + opto/relay/MOSFET isolation; Flipper GPIO is logic-only.
+- Read `docs/ecosystem.md`, `docs/irdb.md`, `docs/shields.md` before proposing new hardware or apps.
