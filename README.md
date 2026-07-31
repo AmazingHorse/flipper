@@ -47,7 +47,7 @@ mise run irdb:fetch -- TVs/LG/LG_55LB870V_ZA.ir --curate
 
 | Doc | Covers |
 |-----|--------|
-| [docs/pinouts.md](docs/pinouts.md) | Flipper + Wi-Fi Dev Board pinouts and current/voltage limits |
+| [docs/pinouts.md](docs/pinouts.md) | Full GPIO map (from poster), field clamp harness, Dev Board, limits |
 | [docs/apps/README.md](docs/apps/README.md) | Per-app guides: Wi-Fi board need + pinout |
 | [docs/deploy.md](docs/deploy.md) | Probe, deploy, sync, IRDB fetch, write minimization |
 | [docs/host.md](docs/host.md) | Host bootstrap (mise), OpenOCD/GDB, PulseView, avrdude, WSL |
