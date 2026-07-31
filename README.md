@@ -13,6 +13,7 @@ Personal workspace for Flipper Zero as an **embedded development aid**, centered
 ```bash
 mise install
 mise run install
+mise run help           # task list + examples
 mise run probe          # read-only → state/inventory.json
 mise run apps:fetch     # curated Lab FAPs for your API (.fap gitignored; re-fetch anytime)
 mise run deploy         # host templates + USB hash-skip Flipper sync (no Dev Board flash)
