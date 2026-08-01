@@ -12,3 +12,4 @@ alwaysApply: true
 - USB sync is hash-skip / no default deletes; Dev Board flash only via `flash:devboard`.
 - Honor version pins in `mise.toml` and `requirements.txt` (see README).
 - Prefer stock/Lab apps over new FAPs; motors need dedicated PSU + isolation.
+- Real product firmware stays in sibling repos; prefer Rust logic + C/C++ shims. `examples/bus_loop/` is pattern-only.

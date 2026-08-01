@@ -47,6 +47,7 @@ mise run irdb:fetch -- TVs/LG/LG_55LB870V_ZA.ir --curate
 
 | Doc | Covers |
 |-----|--------|
+| [examples/bus_loop](examples/bus_loop/README.md) | Pattern: Rust logic + C/C++ shim + Flipper UART |
 | [docs/pinouts.md](docs/pinouts.md) | Full GPIO map (from poster), field clamp harness, Dev Board, limits |
 | [docs/apps/README.md](docs/apps/README.md) | Per-app guides: Wi-Fi board need + pinout |
 | [docs/deploy.md](docs/deploy.md) | Probe, deploy, sync, IRDB fetch, write minimization |
@@ -63,6 +64,7 @@ mise run irdb:fetch -- TVs/LG/LG_55LB870V_ZA.ir --curate
 assets/infrared/     curated .ir (from irdb:fetch --curate)
 payload/ext/         other SD payload (apps, …)
 host/templates/      debug snippets → host/generated/
+examples/bus_loop/   PlatformIO pattern sample (logic + ports + Flipper UART)
 state/               inventory (gitignored live files)
 tools/               probe, sync, irdb_fetch
 .cache/              sparse IRDB clone (gitignored)

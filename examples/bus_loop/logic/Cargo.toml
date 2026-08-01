@@ -1,0 +1,22 @@
+[package]
+name = "bus_loop_logic"
+version = "0.1.0"
+edition = "2021"
+description = "Platform-free sample logic (Rust). C/C++ only as UART/HAL shim."
+publish = false
+
+[lib]
+name = "bus_loop_logic"
+crate-type = ["staticlib", "rlib"]
+path = "src/lib.rs"
+
+# Host builds (cargo test / PIO native) use std.
+# Device builds: cargo build --release --no-default-features --target thumbv7em-none-eabihf
+[features]
+default = ["std"]
+std = []
+
+[profile.release]
+lto = true
+codegen-units = 1
+panic = "abort"
